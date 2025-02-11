@@ -57,79 +57,8 @@ Enables peer-to-peer neuro-simulation models.
 
 Key Features & Capabilities:
 
-Human-like cognition: Simulates learning, memory, and reasoning.
-Hybrid AI models: Combines deep learning, reinforcement learning, and predictive coding.
-Neuroplasticity: Adaptive learning through synaptic weight updates.
-Sensorimotor integration: Facilitates interaction with real-world stimuli.
-Autonomous decision-making: Optimized for robotics, cybersecurity, and AI agents.
-
-Installation & Setup 5.1. Prerequisites
-
-Python >= 3.8 #Required for minimal Functional Framework Utilization
-
-Dependencies:
-
-nginx Code:
-
- pip install numpy scipy torch torchvision matplotlib
-
-5.2. Installation To install NeuroPy™, clone the repository from GitHub and install the package:
-
-bash code:
-
-git close https://github.com/neuroPy/neuro.git
-cd neuro
-pip install -r requirement.txt
-
-5.3. Importing NeuroPy Modules
-
-Python Code:
-
-from neuro.core import Neuron
-from neuro.learning import ReinforcementLearning
-from neuro.memory import HopfieldNetwork
-from neuro.predictive import PredictiveCoding
-Example Usage 6.1. Creating a Simple Neuron python
-
-    from neuro.core import Neuron
-Initialize neuron with activation threshold
-    neuron = Neuron(threshold=0.8)
-Stimulate neuron with an input signal
-output = neuron.activate(0.9)
-print(f"Neuron Output: {output}")
-
-6.2. Implementing a Reinforcement Learning Agent
-
-python
-
-      from neuro.learning import QLearning
-Initialize agent
-agent = QLearning(states=5, actions=3, learning_rate=0.1, discount_factor=0.9)
-Train the agent
-agent.learn(state=0, action=1, reward=10, next_state=2)  
-6.3. Implementing Predictive Coding python
-
-from neuro.predictive import PredictiveModel
-Initialize model with sensory input
-model = PredictiveModel(input_dim=10, prediction_dim=5)
-Predict next sensory input
-prediction = model.predict(input_signal=[0.2, 0.4, 0.6, 0.8, 1.0])
-Roadmap & Future Development Enhancement of Neuromorphic Computing Integration Expansion of Real-Time Cognitive Robotics Development of SYN-02 for Advanced Autonomous Systems Cloud-based Neural Cognitive Networks (NCNs) Deployment
-8.1. Reporting Issues If you encounter bugs, submit an issue on GitHub:
-
-URL: GitHub Issues Format:
-
-- Title: Brief description of issue
-- Steps to Reproduce:
-- Expected Behavior:
-- Actual Behavior:
-
-8.2. Pull Requests Fork the repository and create a new branch:
-
-bash
-git checkout -b feature-branch
-Commit changes and push to your branch: bash
-
-git commit -m "Added new reinforcement learning function"
-git push origin feature-branch
-Submit a Pull Request via GitHub.
+- Human-like cognition: Simulates learning, memory, and reasoning.
+- Hybrid AI models: Combines deep learning, reinforcement learning, and predictive coding.
+- Neuroplasticity: Adaptive learning through synaptic weight updates.
+- Sensorimotor integration: Facilitates interaction with real-world stimuli.
+- Autonomous decision-making: Optimized for robotics, cybersecurity, and AI agents.
